@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Zahid Hasan Shovon
 
-<!--
-**zahid-hasan-shovon/zahid-hasan-shovon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science and Engineering student at Southeast University, based in Dhaka, Bangladesh.
 
-Here are some ideas to get you started:
+I am learning Full Stack Development and building my skills step by step through practice and projects. I am interested in creating useful web applications that solve real problems for real users.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+
+- HTML and CSS
+- JavaScript
+- React
+- Full Stack Development fundamentals
+
+## Interests
+
+- Web application development
+- Problem solving
+- Cyber security fundamentals
+- Building products for real users
+
+## Connect with me
+
+- GitHub: https://github.com/zahid-hasan-shovon
+- Location: Dhaka, Bangladesh
